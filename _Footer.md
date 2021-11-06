@@ -1,1 +1,1 @@
-▚ 🤖 ▚ — 𝔻𝕋 — ▚ 💻 ▚ 
+𝔻𝕋 — Copyright &copy; 2021 Dave Arel | Dat is licensed under the [MIT License](https://github.com/davearel/dat/blob/main/LICENSE)
